@@ -1,0 +1,6 @@
+Bday1 = input("When is your birthday?")
+Bday2 = input("When is your birthday?")
+Bday3 = input("When is your birthday?")
+Bday4 = input("When is your birthday?")
+Bday5 = input("When is your birthday?")
+print(Bday1, Bday2, Bday3, Bday4, Bday5)
